@@ -1,0 +1,24 @@
+# ninja log v5
+13	277	7712808900589166	IsletmeUygulamasi_autogen/timestamp	6eaa75a72c29c812
+13	277	7712808900589166	IsletmeUygulamasi_autogen/mocs_compilation.cpp	6eaa75a72c29c812
+706	3868	7710818160915064	CMakeFiles/IsletmeUygulamasi.dir/otobus.cpp.obj	8e927280a088921c
+13	277	7712808900589166	C:/Work/IsletmeUygulamasi/build/Desktop_Qt_6_9_0_MSVC2022_64bit-Debug/IsletmeUygulamasi_autogen/timestamp	6eaa75a72c29c812
+287	3231	7712808933689063	CMakeFiles/IsletmeUygulamasi.dir/IsletmeUygulamasi_autogen/mocs_compilation.cpp.obj	d2f8a9673532ee04
+291	3070	7712808932093927	CMakeFiles/IsletmeUygulamasi.dir/main.cpp.obj	9c96850fbaacaca0
+13	277	7712808900589166	C:/Work/IsletmeUygulamasi/build/Desktop_Qt_6_9_0_MSVC2022_64bit-Debug/IsletmeUygulamasi_autogen/mocs_compilation.cpp	6eaa75a72c29c812
+297	3159	7712808932969082	CMakeFiles/IsletmeUygulamasi.dir/mainwindow.cpp.obj	67d975ff711b977f
+3231	3591	7712808936675015	IsletmeUygulamasi.exe	692a8e17fd026414
+335	2992	7712808931258745	CMakeFiles/IsletmeUygulamasi.dir/yolcu.cpp.obj	4979659a6d6c8917
+723	4196	7710845142897195	CMakeFiles/IsletmeUygulamasi.dir/isletme.cpp.obj	39cf0fd728eb3c52
+320	3301	7711075325033199	CMakeFiles/IsletmeUygulamasi.dir/bilet.cpp.obj	96ac7eee26529c9e
+316	2898	7712808930343506	CMakeFiles/IsletmeUygulamasi.dir/isletmeform.cpp.obj	d65f7ad01d2fc21f
+210	2787	7711071277484705	CMakeFiles/IsletmeUygulamasi.dir/sefer.cpp.obj	9da814e8b8b856c6
+306	3014	7712808931508728	CMakeFiles/IsletmeUygulamasi.dir/otobusekleform.cpp.obj	cbaf25815f9bdf05
+350	3003	7712808931388739	CMakeFiles/IsletmeUygulamasi.dir/yolcudialog.cpp.obj	dfd0812f62019f3e
+326	3048	7712808931848810	CMakeFiles/IsletmeUygulamasi.dir/seferform.cpp.obj	9c7122525f668e2e
+343	2909	7712808930453503	CMakeFiles/IsletmeUygulamasi.dir/biletdialog.cpp.obj	cc850ed3394288c0
+57	688	7726579406880892	build.ninja	e40a07e5ca913be8
+166	294	7700737571921888	IsletmeUygulamasi_autogen/EWIEGA46WW/qrc_images.cpp	3bedce643bf53887
+331	2838	7711075320420675	CMakeFiles/IsletmeUygulamasi.dir/veritabani.cpp.obj	76f391a3e9f95f3e
+166	294	7700737571921888	C:/Work/IsletmeUygulamasi/build/Desktop_Qt_6_9_0_MSVC2022_64bit-Debug/IsletmeUygulamasi_autogen/EWIEGA46WW/qrc_images.cpp	3bedce643bf53887
+652	2167	7710350211933459	CMakeFiles/IsletmeUygulamasi.dir/IsletmeUygulamasi_autogen/EWIEGA46WW/qrc_images.cpp.obj	9a2f84c992d63915

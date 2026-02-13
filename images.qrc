@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>otobus.jpg</file>
+        <file>yol.jpg</file>
+        <file>kokpit.jpg</file>
+        <file>isletme.jpg</file>
+        <file>ic.jpg.jpg</file>
+    </qresource>
+</RCC>
